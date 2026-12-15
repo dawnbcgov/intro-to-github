@@ -10,7 +10,7 @@ title: "GitHub Collaboration Workflows"
 #### **Activity**: Make your own copy of a repo (`clone`)
 :::
 
-We are going to use the repository <https://github.com/dawnbcgov/aq-intro-to-github-shinyapps> that hosts this website for practice today.
+We are going to use the repository <https://github.com/dawnbcgov/intro-to-github> that hosts this website for practice today.
 
 Go ahead and make a copy of the repository with all the files for (or using git terminology "`clone`") this website to your local machine.
 
@@ -25,7 +25,7 @@ Go ahead and make a copy of the repository with all the files for (or using git 
     <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionExample" style="">
       <div class="accordion-body">
         <ol>
-          <li>Find the URL or address of the repository you want to make a local copy of on GitHub (in this case <code>https://github.com/dawnbcgov/aq-intro-to-github-shinyapps.git</code> (how you clone via GitHub desktop) or <code>git@github.com:dawnbcgov/aq-intro-to-github-shinyapps.git</code> (which is how to clone via cli)) </li>
+          <li>Find the URL or address of the repository you want to make a local copy of on GitHub (in this case <code>shttps://github.com/dawnbcgov/intro-to-github.git</code> (how you clone via GitHub desktop) or <code>git@github.com:dawnbcgov/aq-intro-to-github-shinyapps.git</code> (which is how to clone via cli)) </li>
           <li>If you are using GitHub Desktop, go to File > Clone repository </li>
           <li>Or, if you are using the <code>git</code> cli, use Git Bash and the command <code>git clone <url></code> where the <code><url></code> is the address</li>
         </ol>
