@@ -1,6 +1,6 @@
 ---
 title: "Good Morning Hello Kitty"
-___
+---
 
 ## Heading
 
