@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://dawnbcgov.github.io/intro-to-github/index.html</loc>
-    <lastmod>2026-12-15T21:58:31.717Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dawnbcgov.github.io/intro-to-github/02-github-pages-actions.html</loc>
-    <lastmod>2026-12-15T21:58:31.717Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dawnbcgov.github.io/intro-to-github/practice/dawn-test.html</loc>
-    <lastmod>2026-12-15T21:58:31.717Z</lastmod>
+    <loc>https://dawnbcgov.github.io/intro-to-github/01-github-collaboration-workflows.html</loc>
+    <lastmod>2026-12-15T21:59:12.906Z</lastmod>
   </url>
   <url>
     <loc>https://dawnbcgov.github.io/intro-to-github/preparation/index.html</loc>
-    <lastmod>2026-12-15T21:58:31.718Z</lastmod>
+    <lastmod>2026-12-15T21:59:12.907Z</lastmod>
   </url>
   <url>
-    <loc>https://dawnbcgov.github.io/intro-to-github/preparation/markdown-reference.html</loc>
-    <lastmod>2026-12-15T21:58:31.718Z</lastmod>
+    <loc>https://dawnbcgov.github.io/intro-to-github/index.html</loc>
+    <lastmod>2026-12-15T21:59:12.906Z</lastmod>
   </url>
   <url>
-    <loc>https://dawnbcgov.github.io/intro-to-github/practice/pr_review_practice_file.html</loc>
-    <lastmod>2026-12-15T21:58:31.718Z</lastmod>
+    <loc>https://dawnbcgov.github.io/intro-to-github/practice/dawn-test.html</loc>
+    <lastmod>2026-12-15T21:59:12.906Z</lastmod>
   </url>
   <url>
     <loc>https://dawnbcgov.github.io/intro-to-github/practice/index.html</loc>
-    <lastmod>2026-12-15T21:58:31.718Z</lastmod>
+    <lastmod>2026-12-15T21:59:12.907Z</lastmod>
   </url>
   <url>
-    <loc>https://dawnbcgov.github.io/intro-to-github/01-github-collaboration-workflows.html</loc>
-    <lastmod>2026-12-15T21:58:31.717Z</lastmod>
+    <loc>https://dawnbcgov.github.io/intro-to-github/practice/pr_review_practice_file.html</loc>
+    <lastmod>2026-12-15T21:59:12.907Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dawnbcgov.github.io/intro-to-github/02-github-pages-actions.html</loc>
+    <lastmod>2026-12-15T21:59:12.906Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dawnbcgov.github.io/intro-to-github/preparation/markdown-reference.html</loc>
+    <lastmod>2026-12-15T21:59:12.907Z</lastmod>
   </url>
 </urlset>
